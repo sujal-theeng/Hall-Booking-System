@@ -1,0 +1,3 @@
+Grand Ballroom,500,2500.00
+Crystal Hall,200,1500.00
+Garden Pavilion,100,800.00

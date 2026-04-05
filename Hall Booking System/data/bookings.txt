@@ -1,0 +1,2 @@
+B001,customer,Grand Ballroom,2025-07-15,Confirmed
+B002,customer,Crystal Hall,2025-08-20,Confirmed

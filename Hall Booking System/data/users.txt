@@ -1,0 +1,4 @@
+admin,admin,Administrator
+manager,manager,Manager
+scheduler,scheduler,Scheduler
+customer,customer,Customer
